@@ -61,10 +61,18 @@ En seulement 4 étapes !
 
 1.Mettre à jour le dossier partagé
 
+seulement l'UI:
 ```Bash
 cd "Le chemin vers le dossier cloné"
 git pull
 ```
+
+Tout le projet (UI + back-end)
+```Bash
+cd "Le chemin vers le dossier cloné"
+git pull --recurse-submodules
+```
+
 **Rep tant que "Travail non finit"**
 
 2.Faire un changement (travail)
